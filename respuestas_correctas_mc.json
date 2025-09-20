@@ -1,0 +1,86 @@
+[
+  {
+    "q_index": 0,
+    "id": "blackButton031",
+    "name": "answer1",
+    "value": "<p>/juː/ st<b>u</b>dent</p>",
+    "text": "/juː/ student"
+  },
+  {
+    "q_index": 1,
+    "id": "blackButton121",
+    "name": "answer2",
+    "value": "<p>/ʊ/ b<b>u</b>ll</p>",
+    "text": "/ʊ/ bull"
+  },
+  {
+    "q_index": 2,
+    "id": "blackButton211",
+    "name": "answer3",
+    "value": "<p>/ʌ/ <b>u</b>p</p>",
+    "text": "/ʌ/ up"
+  },
+  {
+    "q_index": 3,
+    "id": "blackButton331",
+    "name": "answer4",
+    "value": "<p>/juː/ st<b>u</b>dent</p>",
+    "text": "/juː/ student"
+  },
+  {
+    "q_index": 4,
+    "id": "blackButton431",
+    "name": "answer5",
+    "value": "<p>/juː/ st<b>u</b>dent</p>",
+    "text": "/juː/ student"
+  },
+  {
+    "q_index": 5,
+    "id": "blackButton521",
+    "name": "answer6",
+    "value": "<p>/ʊ/ b<b>u</b>ll</p>",
+    "text": "/ʊ/ bull"
+  },
+  {
+    "q_index": 6,
+    "id": "blackButton611",
+    "name": "answer7",
+    "value": "<p>/ʌ/ <b>u</b>p</p>",
+    "text": "/ʌ/ up"
+  },
+  {
+    "q_index": 7,
+    "id": "blackButton701",
+    "name": "answer8",
+    "value": "<p>/u:/ b<b>oo</b>t</p>",
+    "text": "/u:/ boot"
+  },
+  {
+    "q_index": 8,
+    "id": "blackButton801",
+    "name": "answer9",
+    "value": "<p>/u:/ b<b>oo</b>t</p>",
+    "text": "/u:/ boot"
+  },
+  {
+    "q_index": 9,
+    "id": "blackButton911",
+    "name": "answer10",
+    "value": "<p>/ʌ/ <b>u</b>p</p>",
+    "text": "/ʌ/ up"
+  },
+  {
+    "q_index": 10,
+    "id": "blackButton1011",
+    "name": "answer11",
+    "value": "<p>/ʌ/ <b>u</b>p</p>",
+    "text": "/ʌ/ up"
+  },
+  {
+    "q_index": 11,
+    "id": "blackButton1101",
+    "name": "answer12",
+    "value": "<p>/u:/ b<b>oo</b>t</p>",
+    "text": "/u:/ boot"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "index": 0,
+    "select_id": "0",
+    "text": "paying",
+    "value": null
+  },
+  {
+    "index": 1,
+    "select_id": "1",
+    "text": "to work",
+    "value": null
+  },
+  {
+    "index": 2,
+    "select_id": "2",
+    "text": "not to wear",
+    "value": null
+  },
+  {
+    "index": 3,
+    "select_id": "3",
+    "text": "stealing",
+    "value": null
+  },
+  {
+    "index": 4,
+    "select_id": "4",
+    "text": "to give up",
+    "value": null
+  },
+  {
+    "index": 5,
+    "select_id": "5",
+    "text": "not to leave",
+    "value": null
+  },
+  {
+    "index": 6,
+    "select_id": "6",
+    "text": "trying",
+    "value": null
+  },
+  {
+    "index": 7,
+    "select_id": "7",
+    "text": "not remembering",
+    "value": null
+  },
+  {
+    "index": 8,
+    "select_id": "8",
+    "text": "to come",
+    "value": null
+  },
+  {
+    "index": 9,
+    "select_id": "9",
+    "text": "damaging",
+    "value": null
+  }
+]

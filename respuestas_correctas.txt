@@ -1,0 +1,12 @@
+offered
+refused
+agreed
+promised
+reminded
+advised
+invited
+denied
+admitted
+regretted
+suggested
+accused
